@@ -1,0 +1,30 @@
+{
+  "id": "strawberry-cake",
+  "title": "Strawberry Cake",
+  "kind": "icon",
+  "style": "storybook",
+  "tags": [
+    "inventory",
+    "dessert",
+    "food"
+  ],
+  "text": "",
+  "prompt": "A slice of strawberry cream cake on a small plate.",
+  "concepts": [
+    {
+      "file": "design-1.png"
+    }
+  ],
+  "chosen": "design-1.png",
+  "files": {
+    "image": "design-1.png"
+  },
+  "stats": {},
+  "status": "ready",
+  "favorite": false,
+  "createdAt": "2026-12-26T12:24:00.000Z",
+  "updatedAt": "2026-12-26T12:00:00.000Z",
+  "source": "Kilden examples",
+  "matte": true,
+  "version": 1
+}

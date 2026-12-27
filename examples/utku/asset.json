@@ -1,0 +1,63 @@
+{
+  "id": "utku",
+  "title": "Utku",
+  "kind": "character",
+  "style": "storybook",
+  "tags": [
+    "character",
+    "inventor",
+    "apron",
+    "glasses"
+  ],
+  "text": "",
+  "prompt": "",
+  "concepts": [
+    {
+      "file": "design-1.png"
+    }
+  ],
+  "chosen": "design-1.png",
+  "files": {
+    "glb": "utku.glb",
+    "fbx": "utku.fbx",
+    "color": "utku_color.png",
+    "normal": "utku_normal.png",
+    "metal": "utku_metallic.png",
+    "rigGlb": "utku_rig.glb",
+    "rigFbx": "utku_rig.fbx",
+    "poster": "poster.png",
+    "turntable": "turntable.webp"
+  },
+  "stats": {
+    "tris": 20892,
+    "width": 1.593,
+    "depth": 0.533,
+    "height": 1.7,
+    "tilt": 0,
+    "hidden": 37544,
+    "floaters": 0,
+    "texture": 2048,
+    "ground": 0.4121,
+    "fill": 0.8241
+  },
+  "status": "ready",
+  "favorite": false,
+  "createdAt": "2026-12-26T12:30:00.000Z",
+  "updatedAt": "2026-12-26T12:00:00.000Z",
+  "source": "Kilden examples",
+  "matte": true,
+  "version": 1,
+  "height": 1.7,
+  "rigged": true,
+  "clips": [
+    "Idle",
+    "Interact",
+    "PickUp",
+    "Jump",
+    "Run",
+    "Walk",
+    "Wave"
+  ],
+  "faces": 40000,
+  "skirt": false
+}

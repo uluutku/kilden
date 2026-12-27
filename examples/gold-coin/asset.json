@@ -1,0 +1,30 @@
+{
+  "id": "gold-coin",
+  "title": "Gold Coin",
+  "kind": "icon",
+  "style": "storybook",
+  "tags": [
+    "inventory",
+    "money",
+    "rabbit"
+  ],
+  "text": "",
+  "prompt": "A single shiny gold coin with a rabbit head emblem.",
+  "concepts": [
+    {
+      "file": "design-1.png"
+    }
+  ],
+  "chosen": "design-1.png",
+  "files": {
+    "image": "design-1.png"
+  },
+  "stats": {},
+  "status": "ready",
+  "favorite": false,
+  "createdAt": "2026-12-26T12:25:00.000Z",
+  "updatedAt": "2026-12-26T12:00:00.000Z",
+  "source": "Kilden examples",
+  "matte": true,
+  "version": 1
+}

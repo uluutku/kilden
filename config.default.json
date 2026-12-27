@@ -1,0 +1,29 @@
+{
+  "port": 4870,
+  "lan": false,
+  "dataDir": "data",
+  "writer": {
+    "use": "claude",
+    "claude": { "command": ["claude"], "model": "sonnet" },
+    "local": { "url": "http://127.0.0.1:11434/v1", "model": "qwen3.5:9b", "keyFile": "" }
+  },
+  "comfy": {
+    "url": "http://127.0.0.1:8199",
+    "python": "",
+    "dir": "",
+    "modelDirs": ["runtime/models"],
+    "args": ["--disable-all-custom-nodes", "--cache-none"],
+    "stopAfterMinutes": 10
+  },
+  "blender": "",
+  "models": {
+    "image": "qwen_image_2.1_int8_convrot.safetensors",
+    "imageText": "qwen3vl_8b_w4a8.safetensors",
+    "imageVae": "qwen_image_2.1_vae_bf16.safetensors",
+    "shape": "pixal3d_int8_convrot.safetensors",
+    "shapeAlt": "trellis_2_int8_convrot.safetensors",
+    "background": "birefnet.safetensors"
+  },
+  "quality": { "detail": 1024, "remesh": 512, "texture": 2048, "engine": "pixal3d" },
+  "projects": []
+}

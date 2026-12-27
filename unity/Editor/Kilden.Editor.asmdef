@@ -1,0 +1,8 @@
+{
+  "name": "Kilden.Editor",
+  "rootNamespace": "Kilden",
+  "includePlatforms": [
+    "Editor"
+  ],
+  "autoReferenced": true
+}

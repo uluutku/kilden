@@ -1,0 +1,64 @@
+{
+  "id": "watchman-fox",
+  "title": "Watchman Fox",
+  "kind": "character",
+  "style": "storybook",
+  "tags": [
+    "fox",
+    "night watchman",
+    "character",
+    "lantern",
+    "cute",
+    "animal"
+  ],
+  "text": "night watchman fox with a lantern: a cute fox standing on two legs, navy coat, red scarf, empty hands",
+  "prompt": "A cute adult fox night watchman standing upright on two legs, orange fur, cream muzzle, big amber eyes, rounded ears, thick bushy white-tipped tail. Long navy blue buttoned coat with brass buttons, chunky red knitted scarf, navy watchman cap, a small lantern clipped firmly to the leather belt, dark trousers, sturdy brown boots, empty paws.",
+  "concepts": [
+    {
+      "file": "design-1.png"
+    }
+  ],
+  "chosen": "design-1.png",
+  "files": {
+    "glb": "watchman-fox.glb",
+    "fbx": "watchman-fox.fbx",
+    "color": "watchman-fox_color.png",
+    "normal": "watchman-fox_normal.png",
+    "metal": "watchman-fox_metallic.png",
+    "rigGlb": "watchman-fox_rig.glb",
+    "rigFbx": "watchman-fox_rig.fbx",
+    "poster": "poster.png",
+    "turntable": "turntable.webp"
+  },
+  "stats": {
+    "tris": 13801,
+    "width": 1.062,
+    "depth": 0.784,
+    "height": 1.2,
+    "tilt": 0,
+    "hidden": 16004,
+    "floaters": 2,
+    "texture": 2048,
+    "ground": 0.4019,
+    "fill": 0.8039
+  },
+  "status": "ready",
+  "favorite": false,
+  "createdAt": "2026-12-26T12:29:00.000Z",
+  "updatedAt": "2026-12-26T12:00:00.000Z",
+  "source": "Kilden examples",
+  "matte": true,
+  "version": 1,
+  "height": 1.2,
+  "rigged": true,
+  "clips": [
+    "Idle",
+    "Interact",
+    "PickUp",
+    "Jump",
+    "Run",
+    "Walk",
+    "Wave"
+  ],
+  "faces": 30000
+}

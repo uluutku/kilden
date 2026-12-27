@@ -1,0 +1,10 @@
+{
+  "name": "com.kilden.studio",
+  "version": "2.0.0",
+  "displayName": "Kilden",
+  "description": "One-click prefabs from the Kilden asset studio.",
+  "unity": "2022.3",
+  "author": {
+    "name": "Kilden"
+  }
+}

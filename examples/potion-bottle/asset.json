@@ -1,0 +1,35 @@
+{
+  "id": "potion-bottle",
+  "title": "Potion Bottle",
+  "kind": "icon",
+  "style": "storybook",
+  "tags": [
+    "potion",
+    "bottle",
+    "red",
+    "magic",
+    "health",
+    "icon"
+  ],
+  "text": "red potion bottle",
+  "prompt": "A plump round-bellied potion bottle filled with glowing ruby-red liquid, thick opaque glossy glass, short wide neck wrapped with a chunky twisted rope, large cork stopper sealed with dripping dark wax, golden metal band around the belly, raised heart-shaped emblem on the front, sturdy flat gold base, a few solid bubble bumps on the surface.",
+  "concepts": [
+    {
+      "file": "design-1.png"
+    }
+  ],
+  "chosen": "design-1.png",
+  "files": {
+    "image": "design-1.png"
+  },
+  "stats": {},
+  "status": "ready",
+  "favorite": false,
+  "createdAt": "2026-12-26T12:23:00.000Z",
+  "updatedAt": "2026-12-26T12:00:00.000Z",
+  "source": "Kilden examples",
+  "matte": true,
+  "version": 1,
+  "height": 0.25,
+  "faces": 12000
+}

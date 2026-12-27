@@ -1,0 +1,94 @@
+/* What a running job shows, on the stage and on the asset page. */
+.job-animation {
+  width: 100%;
+  height: 100%;
+  display: block;
+  min-height: 0;
+}
+
+.result-picture:has(.job-animation) {
+  padding: 10px 10px 0;
+}
+
+.finished-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  position: absolute;
+  top: 20px;
+  left: 22px;
+  display: grid;
+  gap: 7px;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.finished-steps li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  animation: appear 0.3s ease-out;
+}
+
+.finished-steps svg {
+  stroke-width: 2.6;
+}
+
+.finished-steps small {
+  color: var(--text-faint);
+  font-variant-numeric: tabular-nums;
+}
+
+.job-story {
+  margin: 0 14px 14px;
+  padding: 16px 18px 14px;
+  border-radius: 20px;
+  background: var(--glass);
+  display: grid;
+  gap: 12px;
+}
+
+.job-now {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  justify-content: space-between;
+}
+
+.job-now b {
+  display: block;
+  font-size: 20px;
+  font-weight: 550;
+  letter-spacing: -0.01em;
+  animation: rise 0.3s ease-out;
+}
+
+.job-now p {
+  color: var(--text-muted);
+  animation: rise 0.35s ease-out;
+}
+
+.job-story progress {
+  height: 4px;
+}
+
+.job-timing {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+
+@media (max-width: 860px) {
+  .finished-steps {
+    display: none;
+  }
+}

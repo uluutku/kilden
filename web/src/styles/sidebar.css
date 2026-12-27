@@ -1,0 +1,213 @@
+.sidebar {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+  padding: 22px 14px;
+  min-height: 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  padding: 0 8px;
+}
+
+.sidebar nav {
+  display: grid;
+  gap: 16px;
+  align-content: start;
+  overflow: auto;
+  flex: 0 1 auto;
+}
+
+.sidebar nav > div {
+  display: grid;
+  gap: 1px;
+}
+
+.sidebar nav h2 {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-faint);
+  padding: 0 10px 4px;
+}
+
+.sidebar nav a {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 7px 10px;
+  border-radius: 12px;
+  color: var(--text-muted);
+}
+
+.sidebar nav a:hover {
+  color: var(--text);
+}
+
+.sidebar nav a[aria-current] {
+  background: var(--surface-raised);
+  color: var(--text);
+}
+
+.sidebar nav small {
+  margin-left: auto;
+  font-size: 13px;
+  color: var(--text-faint);
+  font-variant-numeric: tabular-nums;
+}
+
+.language-switch {
+  position: absolute;
+  top: 19px;
+  right: 14px;
+}
+
+.language-switch button {
+  padding: 5px 12px;
+  font-size: 13px;
+}
+
+.job-list {
+  margin-top: auto;
+  display: grid;
+  gap: 4px;
+  overflow: auto;
+  min-height: 84px;
+}
+
+.job-list:empty {
+  min-height: 0;
+}
+
+.job {
+  display: grid;
+  grid-template-columns: 20px 1fr 26px;
+  gap: 10px;
+  align-items: center;
+  padding: 8px 6px 8px 10px;
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.job a {
+  min-width: 0;
+  display: grid;
+}
+
+.job b,
+.job span,
+.failed-job b {
+  font-weight: 500;
+  font-size: 13.5px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.job span {
+  color: var(--text-muted);
+  font-size: 12.5px;
+  font-weight: 400;
+}
+
+.job a i {
+  height: 2px;
+  margin-top: 6px;
+  background: var(--text);
+  transform-origin: left;
+  transition: transform 0.5s;
+  border-radius: 1px;
+}
+
+.job .icon-button {
+  width: 26px;
+  height: 26px;
+}
+
+.failed-job {
+  display: grid;
+  gap: 2px;
+  padding: 10px;
+  border-radius: 12px;
+  background: var(--surface);
+  font-size: 13px;
+}
+
+.failed-job span {
+  color: var(--error);
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* On a phone the sidebar becomes a bar at the top. */
+@media (max-width: 760px) {
+  .sidebar {
+    flex-flow: row wrap;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 12px;
+  }
+
+  .brand {
+    font-size: 0;
+    gap: 0;
+    padding: 0;
+  }
+
+  .sidebar nav {
+    display: flex;
+    gap: 4px;
+    width: 100%;
+    order: 3;
+    scrollbar-width: none;
+  }
+
+  .sidebar nav > div {
+    display: flex;
+    flex: none;
+    gap: 2px;
+    padding-right: 8px;
+    border-right: 1px solid var(--surface-active);
+  }
+
+  .sidebar nav > div:last-child {
+    border: 0;
+  }
+
+  .sidebar nav h2 {
+    display: none;
+  }
+
+  .sidebar nav a {
+    padding: 8px 10px;
+    gap: 7px;
+  }
+
+  .sidebar nav a span {
+    white-space: nowrap;
+  }
+
+  .language-switch {
+    position: static;
+    margin-left: auto;
+  }
+
+  .language-switch button {
+    padding: 8px 13px;
+  }
+
+  .job-list {
+    width: 100%;
+    margin: 0;
+    min-height: 0;
+    max-height: 92px;
+  }
+}

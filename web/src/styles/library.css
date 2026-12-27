@@ -1,0 +1,261 @@
+.library {
+  padding: 20px 32px 60px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
+.library-bar {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  background: var(--background);
+  z-index: 3;
+  padding: 4px 0 10px;
+}
+
+.search {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--surface);
+  border-radius: 99px;
+  padding: 0 16px;
+  color: var(--text-muted);
+}
+
+.search:focus-within {
+  background: var(--surface-raised);
+}
+
+.search input {
+  flex: 1;
+  min-width: 0;
+  background: none;
+  padding: 12px 0;
+  outline: 0;
+  font-size: 16px;
+  color: var(--text);
+}
+
+.search input::-webkit-search-cancel-button {
+  filter: invert(1) grayscale(1);
+}
+
+.search kbd {
+  font: inherit;
+  font-size: 13px;
+  background: var(--surface-active);
+  border-radius: 6px;
+  padding: 1px 8px;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.filters > div {
+  display: flex;
+  flex-wrap: wrap;
+  margin-right: auto;
+}
+
+.filters button {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  padding: 8px 13px;
+  border-radius: 99px;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.filters button:hover {
+  color: var(--text);
+}
+
+.filters button[aria-checked="true"],
+.filters button[aria-pressed="true"] {
+  background: var(--surface-active);
+  color: var(--text);
+}
+
+.filters small {
+  color: var(--text-faint);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.library-group {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+  margin-bottom: 34px;
+}
+
+.library-group h2 {
+  display: flex;
+  gap: 9px;
+  align-items: baseline;
+}
+
+.library-group small {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--text-faint);
+}
+
+.other-results {
+  padding: 26px 10px;
+}
+
+.other-results a {
+  text-decoration: underline;
+  color: var(--text-muted);
+}
+
+.other-results a:hover {
+  color: var(--text);
+}
+
+/* All models on one ground line */
+.library.as-lineup {
+  height: 100%;
+  padding-bottom: 0;
+}
+
+.lineup {
+  position: relative;
+  flex: 1;
+  min-height: 320px;
+  margin: 0 -32px;
+  overflow: hidden;
+}
+
+.lineup-row {
+  position: absolute;
+  inset: 0;
+  overflow: auto hidden;
+  display: flex;
+  gap: 18px;
+  padding: 0 60px 0 96px;
+  cursor: grab;
+}
+
+.lineup-row:active {
+  cursor: grabbing;
+}
+
+.lineup-row a {
+  position: relative;
+  flex: none;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  text-align: center;
+  padding-bottom: 14px;
+  user-select: none;
+}
+
+.lineup-row img {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  max-width: none;
+  pointer-events: none;
+}
+
+.lineup-row a:hover img {
+  filter: brightness(1.12);
+}
+
+.lineup-row b,
+.lineup-row span {
+  position: relative;
+  z-index: 1;
+  text-shadow:
+    0 0 4px #141414,
+    0 0 8px #141414;
+}
+
+.lineup-row b {
+  font-weight: 500;
+  font-size: 13.5px;
+  max-width: calc(100% + 12px);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.lineup-row span {
+  color: var(--text-faint);
+  font-size: 13px;
+}
+
+.ruler i {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: #232323;
+}
+
+.ruler .ground {
+  background: #4a4a4a;
+}
+
+.ruler span {
+  position: absolute;
+  left: 32px;
+  bottom: 3px;
+  font-style: normal;
+  font-size: 13px;
+  color: var(--text-faint);
+}
+
+.zoom {
+  position: absolute;
+  top: 6px;
+  right: 32px;
+  z-index: 2;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  color: var(--text-muted);
+  font-size: 14px;
+  background: var(--background);
+  padding: 6px 14px;
+  border-radius: 99px;
+}
+
+@media (max-width: 760px) {
+  .library {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .library-bar {
+    flex-wrap: wrap;
+  }
+
+  .search {
+    flex-basis: 100%;
+  }
+
+  .search kbd {
+    display: none;
+  }
+
+  .lineup {
+    margin: 0 -14px;
+  }
+}

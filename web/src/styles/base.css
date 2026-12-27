@@ -1,0 +1,229 @@
+/* Colors, plain elements and the frame around every page. */
+:root {
+  --background: #121212;
+  --surface: #1a1a1a;
+  --surface-raised: #242424;
+  --surface-active: #303030;
+  --line: #262626;
+  --text: #f2f2f2;
+  --text-muted: #a0a0a0;
+  --text-faint: #7d7d7d;
+  --error: #ff9583;
+  --glass: rgba(18, 18, 18, 0.78);
+
+  font-family: "Host Grotesk Variable", "Segoe UI", sans-serif;
+  font-size: 15px;
+  line-height: 1.45;
+  color: var(--text);
+  background: var(--background);
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+  scrollbar-width: thin;
+  scrollbar-color: #3a3a3a transparent;
+}
+
+/* The user's own setting; see lib/motion.ts. */
+.reduced-motion * {
+  animation: none !important;
+  transition: none !important;
+}
+
+body,
+h1,
+h2,
+h3,
+p,
+dl,
+dd,
+figure {
+  margin: 0;
+}
+
+h1 {
+  font-size: 34px;
+  font-weight: 500;
+  letter-spacing: -0.022em;
+  line-height: 1.15;
+}
+
+h2 {
+  font-size: 15px;
+  font-weight: 550;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  background: none;
+  border: 0;
+  cursor: pointer;
+  padding: 0;
+}
+
+button:disabled {
+  cursor: default;
+  opacity: 0.5;
+}
+
+input,
+textarea,
+select {
+  background: var(--surface-raised);
+  border: 0;
+  border-radius: 10px;
+  padding: 8px 12px;
+}
+
+select {
+  padding-right: 8px;
+}
+
+textarea {
+  resize: vertical;
+  width: 100%;
+}
+
+::placeholder {
+  color: var(--text-faint);
+  opacity: 1;
+}
+
+input[type="checkbox"] {
+  accent-color: var(--text);
+  width: 16px;
+  height: 16px;
+  margin: 0;
+}
+
+input[type="range"] {
+  accent-color: var(--text);
+  padding: 0;
+}
+
+progress {
+  appearance: none;
+  height: 3px;
+  width: 100%;
+  border: 0;
+  border-radius: 2px;
+  overflow: hidden;
+  background: var(--surface-active);
+}
+
+progress::-webkit-progress-bar {
+  background: var(--surface-active);
+}
+
+progress::-webkit-progress-value {
+  background: var(--text);
+  transition: width 0.4s;
+}
+
+progress::-moz-progress-bar {
+  background: var(--text);
+}
+
+:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+.app {
+  display: grid;
+  grid-template-columns: 232px minmax(0, 1fr);
+  height: 100dvh;
+}
+
+main {
+  overflow: auto;
+  position: relative;
+}
+
+.loading {
+  padding: 44px 32px;
+  color: var(--text-muted);
+}
+
+.offline {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: var(--text);
+  color: var(--background);
+  padding: 10px 20px;
+  font-weight: 500;
+}
+
+.toast-area {
+  position: fixed;
+  inset: auto 0 26px;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  z-index: 9;
+}
+
+.toast {
+  background: var(--text);
+  color: #141414;
+  padding: 11px 20px;
+  border-radius: 22px;
+  font-weight: 500;
+  max-width: min(620px, 90vw);
+  animation: slide-in 0.22s ease-out;
+  overflow-wrap: anywhere;
+}
+
+.toast.error {
+  background: var(--error);
+}
+
+.toast button {
+  margin-left: 16px;
+  font-weight: 650;
+  text-decoration: underline;
+  pointer-events: auto;
+}
+
+@keyframes slide-in {
+  from {
+    transform: translateY(12px);
+    opacity: 0;
+  }
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+}
+
+@media (max-width: 760px) {
+  .app {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto minmax(0, 1fr);
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+}

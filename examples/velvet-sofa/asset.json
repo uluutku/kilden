@@ -1,0 +1,52 @@
+{
+  "id": "velvet-sofa",
+  "title": "Red Velvet Sofa",
+  "kind": "prop",
+  "style": "storybook",
+  "tags": [
+    "sofa",
+    "velvet",
+    "red",
+    "bunny pillow",
+    "furniture"
+  ],
+  "text": "small red velvet sofa, two-seater, with a bunny-eared pillow",
+  "prompt": "A small two-seater sofa upholstered in plush red velvet, with a rounded tufted backrest, chunky rolled armrests, two thick seat cushions and four short stubby wooden legs. One plump cream pillow with two thick, upright bunny ears and a tiny stitched face rests against the backrest, firmly touching the seat. Soft piping trims the edges.",
+  "concepts": [
+    {
+      "file": "design-1.png"
+    }
+  ],
+  "chosen": "design-1.png",
+  "files": {
+    "glb": "velvet-sofa.glb",
+    "fbx": "velvet-sofa.fbx",
+    "color": "velvet-sofa_color.png",
+    "normal": "velvet-sofa_normal.png",
+    "metal": "velvet-sofa_metallic.png",
+    "poster": "poster.png",
+    "turntable": "turntable.webp"
+  },
+  "stats": {
+    "tris": 7447,
+    "width": 1.216,
+    "depth": 0.778,
+    "height": 0.8,
+    "tilt": 11.1,
+    "hidden": 12235,
+    "texture": 2048,
+    "ground": 0.2677,
+    "fill": 0.5354
+  },
+  "status": "ready",
+  "favorite": false,
+  "createdAt": "2026-12-26T12:28:00.000Z",
+  "updatedAt": "2026-12-26T12:00:00.000Z",
+  "source": "Kilden examples",
+  "matte": true,
+  "version": 1,
+  "height": 0.8,
+  "rigged": false,
+  "clips": [],
+  "faces": 20000
+}

@@ -1,0 +1,309 @@
+/* The large area that previews what will be made and then shows the result. */
+.stage {
+  position: relative;
+  flex: none;
+  height: calc(100dvh - 250px);
+  min-height: 420px;
+  max-height: 820px;
+  border-radius: 24px;
+  overflow: hidden;
+  background: radial-gradient(ellipse 70% 55% at 50% 62%, #323232, var(--surface) 80%);
+  display: flex;
+  flex-direction: column;
+}
+
+.home-stage .stage {
+  height: min(60vh, 560px);
+}
+
+.stage.tiled {
+  background-color: var(--surface);
+  background-position: center;
+}
+
+.stage > .spacer {
+  flex: 1;
+}
+
+.attached-picture {
+  flex: 1;
+  min-height: 0;
+  object-fit: contain;
+  padding: 28px;
+}
+
+.stage-bar {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 0 12px 12px;
+  padding: 8px 10px 8px 18px;
+  min-height: 52px;
+  border-radius: 18px;
+  background: var(--glass);
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.stage-bar label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--text);
+}
+
+.stage-bar input {
+  width: 220px;
+  background: none;
+}
+
+.stage-bar > span:last-child {
+  margin-left: auto;
+  padding-right: 8px;
+  text-align: right;
+}
+
+.stage-bar > button:not(.button) {
+  margin-left: auto;
+  padding: 6px 10px;
+  color: var(--text);
+  text-decoration: underline;
+}
+
+/* An object at its real size next to a person */
+.size-scene {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: clamp(18px, 4vw, 64px);
+  margin: 34px 28px 18px;
+}
+
+.person {
+  fill: #6c6c6c;
+  flex: none;
+}
+
+.sized-object {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  transition: height 0.12s ease-out;
+  max-width: 78%;
+}
+
+.sized-object img {
+  height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+  object-position: 50% 100%;
+}
+
+.sized-object .sample-missing {
+  width: auto;
+  height: 100%;
+  aspect-ratio: 1;
+}
+
+.height-handle {
+  position: absolute;
+  left: -10px;
+  right: -10px;
+  top: -13px;
+  height: 26px;
+  cursor: ns-resize;
+  touch-action: none;
+}
+
+.height-handle::before {
+  content: "";
+  position: absolute;
+  inset: 12px 0 auto;
+  border-top: 1.5px dashed #bdbdbd;
+}
+
+.height-handle span {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  transform: translateX(-50%);
+  background: var(--text);
+  color: var(--background);
+  border-radius: 99px;
+  padding: 2px 12px;
+  font-size: 14px;
+  font-weight: 550;
+  white-space: nowrap;
+}
+
+/* Icons in the inventory of a game */
+.inventory {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-content: safe center;
+  justify-content: center;
+  padding: 20px 8%;
+}
+
+.inventory > * {
+  border-radius: 16px;
+  background: rgba(18, 18, 18, 0.55);
+  display: grid;
+  place-items: center;
+  padding: 10px;
+  flex: none;
+}
+
+.inventory a:hover {
+  background: rgba(70, 70, 70, 0.6);
+}
+
+.inventory .new-icon {
+  box-shadow: inset 0 0 0 1.5px #d8d8d8;
+}
+
+.inventory img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  min-width: 0;
+  min-height: 0;
+}
+
+.picture-frame {
+  margin: auto;
+  height: 82%;
+  aspect-ratio: 1;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
+  transition: aspect-ratio 0.2s;
+}
+
+.picture-frame.landscape {
+  aspect-ratio: 1344 / 768;
+  height: auto;
+  width: min(82%, 900px);
+  max-height: 90%;
+}
+
+.picture-frame.portrait {
+  aspect-ratio: 768 / 1344;
+}
+
+.picture-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* The result */
+.result-picture {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  place-items: center;
+  padding: 22px;
+}
+
+.result-picture > img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  animation: appear 0.35s ease-out;
+}
+
+.result-picture .turntable {
+  height: 100%;
+  max-width: 100%;
+}
+
+.close-stage {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+  background: var(--glass);
+}
+
+.candidates {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  padding-bottom: 10px;
+}
+
+.candidates button {
+  width: 64px;
+  height: 64px;
+  border-radius: 14px;
+  background: var(--glass);
+  display: grid;
+  place-items: center;
+  opacity: 0.65;
+}
+
+.candidates button:hover,
+.candidates button[aria-pressed="true"] {
+  opacity: 1;
+}
+
+.candidates button[aria-pressed="true"] {
+  box-shadow: 0 0 0 2px var(--text);
+}
+
+.candidates img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 4px;
+}
+
+.outcome {
+  display: grid;
+  min-width: 0;
+}
+
+.outcome b {
+  color: var(--text);
+  font-weight: 550;
+}
+
+.discard {
+  color: var(--text-muted);
+}
+
+.discard:hover:not(:disabled) {
+  color: var(--error);
+}
+
+@media (max-height: 820px) {
+  .stage {
+    height: calc(100dvh - 210px);
+  }
+}
+
+@media (max-width: 860px) {
+  .stage {
+    height: 440px;
+  }
+
+  .stage-bar {
+    flex-wrap: wrap;
+  }
+
+  .stage-bar input {
+    width: 150px;
+  }
+
+  .stage-bar .spacer {
+    display: none;
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "crystal",
+  "title": "Crystal",
+  "kind": "icon",
+  "style": "storybook",
+  "tags": [
+    "inventory",
+    "mineral",
+    "precious"
+  ],
+  "text": "",
+  "prompt": "A small cluster of three pink and lilac crystals on a little grey rock base, single object, centered.",
+  "concepts": [
+    {
+      "file": "design-1.png"
+    }
+  ],
+  "chosen": "design-1.png",
+  "files": {
+    "image": "design-1.png"
+  },
+  "stats": {},
+  "status": "ready",
+  "favorite": false,
+  "createdAt": "2026-12-26T12:27:00.000Z",
+  "updatedAt": "2026-12-26T12:00:00.000Z",
+  "source": "Kilden examples",
+  "matte": true,
+  "version": 1
+}

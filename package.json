@@ -1,0 +1,38 @@
+{
+  "name": "kilden",
+  "version": "2.0.0",
+  "private": true,
+  "license": "MIT",
+  "repository": "github:uluutku/kilden",
+  "type": "module",
+  "description": "Local asset studio: game-ready 2D and 3D assets from a description or a photo",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "workspaces": [
+    "web"
+  ],
+  "scripts": {
+    "start": "node server/main.ts",
+    "setup": "node scripts/setup.ts",
+    "doctor": "node scripts/doctor.ts",
+    "update": "node scripts/update.ts",
+    "contribute": "node scripts/contribute.ts",
+    "build": "npm run build --workspace web",
+    "lint": "biome check .",
+    "format": "biome check --write .",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p web",
+    "test": "node --test \"test/*.test.ts\"",
+    "check": "npm run lint && npm run typecheck && npm test && npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.20.0",
+    "sharp": "^0.35.6",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.12",
+    "@types/node": "^22.0.0",
+    "typescript": "^7.1.2"
+  }
+}

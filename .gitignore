@@ -1,0 +1,7 @@
+node_modules/
+web/dist/
+data/
+runtime/
+config.local.json
+*.log
+__pycache__/

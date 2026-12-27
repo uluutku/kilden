@@ -1,0 +1,198 @@
+.settings {
+  max-width: 980px;
+  padding: 44px 32px 80px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+}
+
+.settings h1 {
+  margin-bottom: 14px;
+}
+
+.settings section {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: 14px 40px;
+  padding: 22px 0;
+  border-top: 1px solid var(--line);
+}
+
+.settings section > div:first-child p {
+  color: var(--text-muted);
+  margin-top: 4px;
+  font-size: 14px;
+}
+
+.settings section > div:last-child {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+  justify-items: start;
+  align-content: start;
+  overflow-wrap: anywhere;
+}
+
+.settings h3,
+.settings label {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--text-muted);
+}
+
+.settings label {
+  display: grid;
+  gap: 5px;
+  width: 100%;
+}
+
+.settings label input {
+  color: var(--text);
+  font-size: 15px;
+}
+
+.settings form {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+}
+
+.settings form input {
+  flex: 1;
+  min-width: 0;
+}
+
+.settings code {
+  font: inherit;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+  background: var(--surface);
+  padding: 8px 14px;
+  border-radius: 12px;
+}
+
+.project-folder {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  background: var(--surface);
+  border-radius: 12px;
+  padding: 4px 6px 4px 14px;
+  overflow-wrap: anywhere;
+}
+
+/* What is installed and what is missing */
+.settings .setup-status > div:last-child {
+  gap: 22px;
+  justify-items: stretch;
+}
+
+.setup-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.setup-buttons .button.primary {
+  padding: 9px 18px;
+}
+
+.setup-status pre {
+  margin: 14px 0 0;
+  background: var(--surface);
+  border-radius: 12px;
+  padding: 12px 14px;
+  font: inherit;
+  font-size: 13px;
+  color: var(--text-muted);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.component-group h3 {
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.component-group ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.component-group li {
+  display: grid;
+  grid-template-columns: 10px minmax(0, 1fr) auto 84px;
+  gap: 12px;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #222;
+}
+
+.component-group li > div {
+  display: grid;
+  min-width: 0;
+}
+
+.component-group li > i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--text);
+}
+
+.component-group .is-missing > i {
+  background: none;
+  box-shadow: inset 0 0 0 2px var(--error);
+}
+
+.component-group .is-optional > i {
+  background: none;
+  box-shadow: inset 0 0 0 1.5px var(--text-faint);
+}
+
+.component-group .is-warning > i {
+  background: var(--error);
+}
+
+.component-group b {
+  font-weight: 500;
+}
+
+.component-group span {
+  color: var(--text-faint);
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.component-group small {
+  grid-column: 3;
+  color: var(--text-faint);
+  font-variant-numeric: tabular-nums;
+}
+
+.component-group em {
+  grid-column: 4;
+  font-style: normal;
+  font-size: 14px;
+  color: var(--text-muted);
+  text-align: right;
+}
+
+.component-group .is-missing em,
+.component-group .is-warning em {
+  color: var(--error);
+}
+
+@media (max-width: 760px) {
+  .settings {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .settings section {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

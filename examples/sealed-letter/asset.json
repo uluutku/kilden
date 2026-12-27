@@ -1,0 +1,30 @@
+{
+  "id": "sealed-letter",
+  "title": "Sealed Letter",
+  "kind": "icon",
+  "style": "storybook",
+  "tags": [
+    "inventory",
+    "letter",
+    "mail"
+  ],
+  "text": "",
+  "prompt": "A cream envelope sealed with a red wax seal with a rabbit emblem.",
+  "concepts": [
+    {
+      "file": "design-1.png"
+    }
+  ],
+  "chosen": "design-1.png",
+  "files": {
+    "image": "design-1.png"
+  },
+  "stats": {},
+  "status": "ready",
+  "favorite": false,
+  "createdAt": "2026-12-26T12:26:00.000Z",
+  "updatedAt": "2026-12-26T12:00:00.000Z",
+  "source": "Kilden examples",
+  "matte": true,
+  "version": 1
+}
